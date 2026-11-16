@@ -1,6 +1,6 @@
 name: materialcraft
 title: MaterialCraft
-base: core24
+base: core26
 version: '0.4.1'
 summary: Node-based procedural material designer
 description: |
