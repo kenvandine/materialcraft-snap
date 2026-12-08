@@ -1,7 +1,7 @@
 name: materialcraft
 title: MaterialCraft
 base: core26
-version: '0.4.1'
+version: '0.5.0'
 summary: Node-based procedural material designer
 description: |
   MaterialCraft is an open-source, native node-based procedural PBR material designer.
